@@ -225,6 +225,7 @@ I found no way to buy bitcoin anonymously, by adequate rate, outside of US and E
 ### Payments / Lending
 
 - [Ecoin](https://www.e-coin.io/?ref=bb5f6a0f682f485ca396da4a002c6777) - free virtual card in mobile app 🍭
+- [IMBA Wallet](https://imbawallet.com/) - multi-chain crypto wallet (Web & Telegram Mini App) with instant virtual Visa/Mastercard cards (Apple Pay/Google Pay), 150+ country travel eSIMs, and B2B Ed25519 API/MCP
 - [Bitpay](https://bitpay.com/) - accept bitcoin, store and spend bitcoin securely, or turn bitcoin into dollars
 - [Ripple](https://ripple.com/) - instant, certain, low-cost international payments
 - [Circle](https://www.circle.com) - peer-to-peer payments with traditional fiat currencies on blockchain
